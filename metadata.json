@@ -1,0 +1,6 @@
+{
+  "name": "SphereCam",
+  "description": "On-device guided 360x180 photo sphere camera with equirectangular stitching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
